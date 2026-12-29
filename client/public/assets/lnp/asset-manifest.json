@@ -1,0 +1,47 @@
+{
+  "project": "LNP instrumentation / mRNA–LNP Mixer",
+  "repository": "https://github.com/hele211/ESP32",
+  "repository_visibility": "unknown",
+  "open_source_license": "unconfirmed; no tracked LICENSE/COPYING found",
+  "revision": "f9a24d5a88524bc48425b8a7712b457e02cd27d9",
+  "branch": "main",
+  "captured_on": "2026-12-06",
+  "asset_type": "Authentic repository UI screenshots with synthetic device state",
+  "hardware_connected": false,
+  "ui_modified": false,
+  "rendering": "Chromium, 390×844 CSS-pixel viewport, device scale 2; complete app-shell capture",
+  "required_disclosure": "Repository UI screenshot with simulated device state; no pump connected. Values are examples, not measured dispensing results or validated settings.",
+  "source_paths": [
+    "/home/ubuntu/ESP32-review/data/index.html",
+    "/home/ubuntu/ESP32-review/data/style.css",
+    "/home/ubuntu/ESP32-review/data/script.js"
+  ],
+  "mock_source_path": "/home/ubuntu/ESP32-review/tools/test_ui.py",
+  "capture_script": "/home/ubuntu/lehefolio/research/esp32-capture-ui.py",
+  "assets": [
+    {
+      "file": "/home/ubuntu/lehefolio/client/public/assets/lnp/esp32-ui-position.png",
+      "web_path": "/assets/lnp/esp32-ui-position.png",
+      "width": 780,
+      "height": 1238,
+      "caption": "Embedded pump interface: selected lipid side, relative positioning and hold-to-run controls. Repository UI screenshot with simulated device state; no pump connected.",
+      "alt": "mRNA–LNP Mixer Position pane with Lipid and mRNA selectors, four held-jog controls and Stop all motion."
+    },
+    {
+      "file": "/home/ubuntu/lehefolio/client/public/assets/lnp/esp32-ui-setup.png",
+      "web_path": "/assets/lnp/esp32-ui-setup.png",
+      "width": 780,
+      "height": 1196,
+      "caption": "Syringe configuration for the lipid and mRNA pumps. Repository UI screenshot with simulated device state; no pump connected.",
+      "alt": "mRNA–LNP Mixer Setup pane with independent syringe make and volume selectors and a calibration-factor section."
+    },
+    {
+      "file": "/home/ubuntu/lehefolio/client/public/assets/lnp/esp32-ui-run.png",
+      "web_path": "/assets/lnp/esp32-ui-run.png",
+      "width": 780,
+      "height": 1132,
+      "caption": "Ratio-based infusion inputs and estimated run progress. Repository UI screenshot with simulated device state; shown values are examples, not validated settings.",
+      "alt": "mRNA–LNP Mixer Run pane with total volume, combined flow, lipid and mRNA ratios, Start run and Stop all motion."
+    }
+  ]
+}

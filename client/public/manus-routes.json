@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Le He — Scientist & Builder" },
+    { "path": "/building", "title": "Building" },
+    { "path": "/building/lnp-instrumentation", "title": "LNP instrumentation — Le He" },
+    { "path": "/building/cricknote", "title": "cRICKnote — Le He" },
+    { "path": "/building/mouse-balancer", "title": "autoScale — Mouse weighing & data entry" },
+    { "path": "/building/:slug", "title": "Project case study" },
+    { "path": "/blog", "title": "Blog" },
+    { "path": "/blog/:slug", "title": "Blog post" }
+  ]
+}
